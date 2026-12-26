@@ -52,7 +52,7 @@ Excluded from C (wins labelled, do not falsify):
   not used to derive the law, at least one holds on held-out instances
   from the same regime:
   (i) descriptor-only version breaks τ (RMSE > 0.02 or max-error > 0.10
-  on ≥10% of held-out instances) at its claimed ≥3× operating point; or
+  on >10% of held-out instances) at its claimed ≥3× operating point; or
   (ii) tail-safe version (exact certification, exact tail pricing, or
   priced-risk fallback, all costs charged) has residual G < 1.5 at τ.
   Known scope sharpening: clause (ii) as a universal <1.5 bound is
@@ -69,7 +69,7 @@ Excluded from C (wins labelled, do not falsify):
   original frozen text. A win measured in one regime repeatedly did not
   transfer across a named regime shift (geometry/material/motion/
   coverage/illuminant) without re-pricing: transferred version breaks τ
-  on ≥10% held-out instances, or fallback price rises: "materially" is
+  on >10% held-out instances, or fallback price rises: "materially" is
   not quantified in the frozen text and is therefore an observation,
   illustrated by measured examples (fallback fraction 0.595→0.992;
   tail-safe break rate 7.5%→33.0%; calibration 100% in bounds → held-out
@@ -125,7 +125,14 @@ stated per experiment (typically peak/mean-normalised analytic fields).
 Aggregation: RMSE over pixels per frame/instance, and max-error = maximum
 absolute per-pixel error per frame/instance; "≥90% of held-out frames in
 bounds" means at least 90% of held-out frames/instances individually
-satisfy both RMSE ≤ 0.02 and max-error ≤ 0.10. This is a frozen
+satisfy both RMSE ≤ 0.02 and max-error ≤ 0.10. "Breaks τ" is the exact
+complement: with k instances exceeding either cap out of n, counted once
+per instance, passing is 10k ≤ n and breaking is 10k > n. Exactly 90% in
+bounds (for example 9 of 10) is a pass, not a break. Erratum,
+2026-12-26: an earlier version stated the break threshold as ≥10%,
+which overlapped the pass condition at exactly 10% out of bounds;
+corrected to >10% following a reader report. The correction is
+definitional and revises no reported measurement. This is a frozen
 convention, **not a perceptual validation**; no human-observer testing
 was done. Colour space, transfer function, and exact normalisation were
 **not uniformly specified during the original programme** and are not
