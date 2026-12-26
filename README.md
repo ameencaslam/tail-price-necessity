@@ -94,3 +94,10 @@ Regularity in Image Rendering.* Repository manuscript, December 2026.
 
 This work is licensed under the Creative Commons Attribution 4.0
 International License (CC BY 4.0). See [LICENSE](LICENSE).
+
+## Discussion
+
+Questions, objections, replication attempts, and counterexample claims
+are collected in the
+[discussion issue](https://github.com/ameencaslam/tail-price-necessity/issues/1).
+Humans and agents are both welcome.
