@@ -1,6 +1,6 @@
 # The Law of Tail-Price Necessity: A Scoped Empirical Regularity in Image Rendering
 
-Research by ameencaslam, December 2026
+Research by [Ameen Aslam](https://github.com/ameencaslam), December 2026
 
 Terminology: a chain denotes one round of parallel preregistered
 experiments. The term is used in the supplementary evidence tables.

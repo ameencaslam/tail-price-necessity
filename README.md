@@ -1,6 +1,6 @@
 # The Law of Tail-Price Necessity
 
-Research by ameencaslam, December 2026.
+Research by [Ameen Aslam](https://github.com/ameencaslam), December 2026.
 
 Terminology: a chain denotes one round of parallel preregistered
 experiments. The term is used in the supplementary evidence tables.
@@ -87,7 +87,7 @@ Section 5.
 
 ## Citation
 
-ameencaslam (2026). *The Law of Tail-Price Necessity: A Scoped Empirical
+[Ameen Aslam](https://github.com/ameencaslam) (2026). *The Law of Tail-Price Necessity: A Scoped Empirical
 Regularity in Image Rendering.* Repository manuscript, December 2026.
 
 ## License
