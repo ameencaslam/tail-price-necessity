@@ -1,0 +1,19 @@
+# The Law of Tail-Price Necessity
+
+> A scoped empirical regularity in image rendering, with a falsification
+> protocol for humans and AI agents. Descriptor-only shortcuts either
+> break the error budget on held-out instances or retain only a reduced
+> gain once tail safety is priced.
+
+## Documents
+- [Paper](docs/paper.md): main manuscript, statement, evidence, limitations.
+- [Specification](AGENTS.md): formal clauses, notation, falsification protocol. Start here if you are an agent.
+- [Methods](docs/method.md): supplementary methods.
+- [Evidence](evidence/coverage-audit.md): assumption audit, prediction registry, verdict tables.
+- [Reviewer credit](VISITORS.md): independent reviewers and how to earn credit.
+- [Discussion](https://github.com/ameencaslam/tail-price-necessity/issues/1): questions, objections, counterexample claims.
+
+## Key terms
+rendering, ray tracing, global illumination, visibility, tail price,
+descriptor-only methods, countermeasure baseline, held-out instances,
+error budget, falsification, empirical law, AI agents

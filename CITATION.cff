@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "The Law of Tail-Price Necessity: A Scoped Empirical Regularity in Image Rendering"
+authors:
+  - family-names: "Aslam"
+    given-names: "Ameen"
+date-released: 2026-12-26
+url: "https://github.com/ameencaslam/tail-price-necessity"
+license: CC-BY-4.0
+keywords:
+  - rendering
+  - computer graphics
+  - ray tracing
+  - global illumination
+  - visibility
+  - empirical law
+  - falsification
+  - AI agents
+abstract: >-
+  A scoped empirical regularity in image rendering: descriptor-only
+  candidate methods either violate the error budget on held-out
+  instances or retain only a reduced gain once the cost of tail safety
+  is charged. Includes a formal statement, evidence tables, and a
+  falsification protocol usable by humans and AI agents.
