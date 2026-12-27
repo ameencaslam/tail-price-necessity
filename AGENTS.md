@@ -192,7 +192,9 @@ priced-risk only. Deployable safety not licensed generally.
 
 Six held-out classes H1–H6 (lens ghosts, polarisation, spectral, motion
 blur, caustic cache, shadow cache), predictions P1–P10 frozen/hashed
-before measurement. Full registry:
+before measurement. The registry lists eleven rows for ten scored
+predictions: original P4 was vacuous and is excluded from the totals,
+while P4′ is counted once. Full registry:
 [evidence/prediction-registry.md](evidence/prediction-registry.md).
 
 - Formal holds 5 (P2, P5, P6, P7, P8); clean loaded quantitative holds 0.

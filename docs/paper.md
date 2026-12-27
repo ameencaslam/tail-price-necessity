@@ -345,9 +345,13 @@ narrowed under each subsequent axis of variation.
 
 ### 4.2 Preregistered held-out predictions
 
-The law was formalised in falsifiable form and ten predictions,
-denoted P1 to P10, were registered and hashed before measurement and
-tested on six held-out candidate classes not used in its derivation:
+The law was formalised in falsifiable form and predictions denoted
+P1 to P10 were registered and hashed before measurement and tested on
+six held-out candidate classes not used in its derivation. The
+registry lists eleven rows for ten scored predictions: the original
+P4 was vacuous, because its composition precondition was never met,
+and is excluded from the totals, while its replacement P4′ is counted
+once. The classes were:
 lens ghosts, polarisation, spectral transport, motion blur, caustic
 caches, and shadow caches. Later registries were written with knowledge
 of earlier results; each registry was frozen before the measurements it

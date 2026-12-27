@@ -85,6 +85,12 @@ tested: 4 (clause-(ii) price, composition clause, v2 ρ-band, v3 formula);
 survived as frozen across regimes: **0**. Descriptor-only ≥3× in-bounds
 counterexamples across H1–H6: **0**.
 
+Eleven rows document ten scored predictions. The original P4 pair
+never met the composition precondition and is excluded from the
+totals. The tally counts P4′ once, using the ghost-heavy result under
+the revised pairing and registered baseline; its primary regime was
+vacuous.
+
 "Loaded" means the test could actually have failed in the relevant way:
 a ≥3× operating point could exist, τ is reachable by the baseline, failure
 is tail-led rather than median-wide, and (for shift tests) the descriptor
